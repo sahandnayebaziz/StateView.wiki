@@ -26,7 +26,7 @@ homeView.renderDeep()
 
 The call to `renderDeep()` will run the first pass of `render()` and set the view up to update itself when your data changes. All children of this `StateView`will update themselves without any further setup. Calling `renderDeep` is only required on the first `StateView` subclass in a view hierarchy if that instance was added manually.
 
-For more on `StateView` and `StateViewController`, visit the full documentation.
+For more on `StateView` and `StateViewController`, visit the [full documentation](https://github.com/sahandnayebaziz/StateView/wiki/Documentation).
 
 ### Adding subviews
 
@@ -60,7 +60,7 @@ place(button, key: "button") { make in
 
 Your `StateView` subclass can initialize another `StateView` subclass automatically, so you can simply pass the type of that `StateView` to `place()`. Your `StateView` subclass can place an already initialized `UIView` subclass that isn't a `StateView` so you can configure that `UIView` subclass before placing it. This is helpful for doing something like setting the text of a `UILabel`. You can set the properties of your `UILabel` inside the run of `render()` and `place()` that `UILabel` once it's ready to go.
 
-For more on `place()`, visit the full documentation.  
+For more on `place()`, visit the [full documentation](https://github.com/sahandnayebaziz/StateView/wiki/Documentation).  
 
 ### Using State and Props
 
@@ -140,4 +140,4 @@ You can easily accept a value in your `StateView` coming back from a function `p
 
 **Summary:** Simply update your `state`, or a computed value outside of `state` that you are passing as a `prop` in your `render()` method, and your view and its subviews will update themselves. `render()` is a pure function of `state` and `props`. This means that given the same `state` and `props`, `render()` will always produce the same result.
 
-For more on `state` and `props`, visit the full documentation.
+For more on `state` and `props`, visit the [full documentation](https://github.com/sahandnayebaziz/StateView/wiki/Documentation).
