@@ -146,3 +146,8 @@ You can easily accept a value in your `StateView` coming back from a function `p
 **Summary:** Simply update your `state`, or a computed value outside of `state` that you are passing as a `prop` in your `render()` method, and your view and its subviews will update themselves. `render()` is a pure function of `state` and `props`. This means that given the same `state` and `props`, `render()` will always produce the same result.
 
 For more on `state` and `props`, visit the [full documentation](https://github.com/sahandnayebaziz/StateView/wiki/Documentation).
+
+Contents: 
+- [Initializing a StateView](#initializing-a-stateview)
+- [Adding Subviews](#adding-subviews)
+- [Using State and Props](#using-state-and-props)
