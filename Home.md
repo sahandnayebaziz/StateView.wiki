@@ -1,4 +1,4 @@
-Welcome to the StateView wiki!
+Welcome to the StateView wiki.
 
 Here, you can…  
 - Read the [getting started guide](https://github.com/sahandnayebaziz/StateView/wiki/Getting-started) 
