@@ -1,7 +1,5 @@
 This document lists and describe the objects and methods you can use with StateView.
 
-> This documentation is incomplete as of 4/11/16. This documentation will be completed over the next couple of days.
-
 For a general introduction to StateView, including how to initialize a StateView, add subviews, and use state and props, take a look at the [getting started](https://github.com/sahandnayebaziz/StateView/wiki/Getting-started) guide.
 
 Contents 
@@ -52,6 +50,8 @@ A method that includes a subview to be added (or kept, if placed in the previous
 This method differs slightly depending on whether you would like to place a `StateView` or a `UIView`. If you are placing a `StateView`, this method is `place(type: StateView.Type, key: String, constraints: ((make: ConstraintMaker -> Void)) -> ShadowViewElement)`. If you are placing a `UIView`, initialize the `UIView` first and then use `place(view: UIView, key: String, constraints: ((make: ConstraintMaker) -> Void)) -> ShadowViewElement)`. 
 
 For a general discussion of `place()`, take a look at the [getting started](https://github.com/sahandnayebaziz/StateView/wiki/Getting-started) guide.
+
+More coming soon.
 
 Contents 
 - [StateView](#stateview)
