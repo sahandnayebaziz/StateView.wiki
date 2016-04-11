@@ -1,5 +1,7 @@
 This document lists and describe the objects and methods you can use with StateView.
 
+> This documentation is incomplete as of 4/11/16. This documentation will be completed over the next couple of days.
+
 For a general introduction to StateView, including how to initialize a StateView, add subviews, and use state and props, take a look at the [getting started](https://github.com/sahandnayebaziz/StateView/wiki/Getting-started) guide.
 
 Contents 
