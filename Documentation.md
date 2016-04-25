@@ -42,7 +42,7 @@ A method that is called anytime there is a change to `state`. Override this meth
 For a general discussion of `render()`, take a look at the [getting started](https://github.com/sahandnayebaziz/StateView/wiki/Getting-started) guide.
 
 **resolveProps** *method*  
-An internal method that resolves any `StateViewPropWithStateLink` that came from a call to `prop(forKey: String, isLinkedToKeyInState: String)` into a `StateViewProp` with a value by getting the value in state for the linked key.
+An internal method that resolves any `StateViewPropWithStateLink` that came from a call to `prop(forKey: StateKey, isLinkedToKeyInState: String)` into a `StateViewProp` with a value by getting the value in state for the linked key.
 
 **place** *method*  
 A method that includes a subview to be added (or kept, if placed in the previous run of `render()`) after the current run of `render()` is completed. 
