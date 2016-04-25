@@ -3,7 +3,7 @@ This page contains full documentation for every release of StateView.
 # 0.2 (Release Candidate 1)
 
 
-**Documentation**
+## Documentation
 
 This document lists and describe the objects and methods you can use with StateView.
 
