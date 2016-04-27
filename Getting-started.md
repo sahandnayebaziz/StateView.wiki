@@ -81,7 +81,7 @@ self.state["displayingThankYou"] = true
 self.state["selectedShipping"] = nil
 ````
 
-You are encouraged to keep values in `state`. The more descriptive you can be with keys and values in `state` that work for you, the better. You are also encouraged to store objects of any types that work for you in `state`, as `state` is a dictionary with type `[String: AnyObject]`.
+You are encouraged to keep values in `state`. The more descriptive you can be with keys and values in `state` that work for you, the better. You are also encouraged to store objects of any types that work for you in `state`, as `state` is a dictionary with type `[String: Any]`.
 
 You can use `state` as a dependable place you can look to see how your view looks onscreen without actually having to see it there. Anything in `state` that is used to configure your `StateView` or any of its children is always up-to-date in your view hierarchy. Simply update your `state` and any view that depends on `state` will update itself. 
 
@@ -106,7 +106,7 @@ let selectedShipping = self.state["selectedShipping"]
 shippingSummary.prop(forKey: "shipping", is: selectedShipping)
 ````
 
-You can then access any of the values passed in `props` in that subview by accessing `self.props`. You are encouraged to pass objects of any types that work for you in `props`, as `props` is a dictionary with type `[String: AnyObject]`.
+You can then access any of the values passed in `props` in that subview by accessing `self.props`. You are encouraged to pass objects of any types that work for you in `props`, as `props` allows values of type `Any`.
 
 You can use `prop(forKey: String, isLinkedToKeyInState: String) -> Void` as a shortcut to pass a value in `state` as a `prop` .
 
@@ -122,7 +122,7 @@ shippingSummary.prop(forKey: "shipping", isLinkedToKeyInState: "selectedShipping
 
 This way you can easily connect one view's use of a value in `state` with its subview's use of that same value.
 
-You can communicate in the opposite direction, from subview to parent view, by passing the subview a function in `props`. You are encouraged to pass objects of any types that work for you, as a subview can receive a function prop with type `([String: AnyObject]->Void)`. You can pass a function that can be called to say that something was done, or one that can be given a selection from a group of items, or one that can do anything else you can imagine. 
+You can communicate in the opposite direction, from subview to parent view, by passing the subview a function in `props`. You are encouraged to pass objects of any types that work for you, as a subview can receive a function prop with type `([String: Any]->Void)`. You can pass a function that can be called to say that something was done, or one that can be given a selection from a group of items, or one that can do anything else you can imagine. 
 
 To pass values from a subview back to its parent view, pass a function as a `prop`:
 
