@@ -18,12 +18,12 @@ A subclass of `UIView`.
 An instance of `ShadowView` that is initialized automatically. `shadow` keeps an always up-to-date record of views that have been added to this instance of `StateView` and orchestrates the addition, removal, and updating of subviews in an instance of `StateView`.
 
 **props** *property*  
-A dictionary with type `[String: AnyObject]` that contains any values passed in from the parent view of this instance of `StateView`.
+An array with type `[StateViewProp]` that contains any values passed in from the parent view of this instance of `StateView`.
 
 For a general discussion of `props`, take a look at the [getting started](https://github.com/sahandnayebaziz/StateView/wiki/Getting-started) guide.
 
 **state** *property*  
-A dictionary with type `[String: AnyObject]` that contains values set by this instance of `StateView`. Values saved in `state` should describe the current state of this view as completely as possible and be used in the `render()` method of this instance of `StateView` to influence the content and inclusion of subviews.
+A dictionary with type `[String: Any]` that contains values set by this instance of `StateView`. Values saved in `state` should describe the current state of this view as completely as possible and be used in the `render()` method of this instance of `StateView` to influence the content and inclusion of subviews.
 
 For a general discussion of `state`, take a look at the [getting started](https://github.com/sahandnayebaziz/StateView/wiki/Getting-started) guide.
 
@@ -31,7 +31,7 @@ For a general discussion of `state`, take a look at the [getting started](https:
 The `UIViewController` that is displaying the hierarchy of views containing this instance of `StateView`. Use this property to make calls to methods like `presentViewController()`. 
 
 **getInitialState** *method*  
-Returns a dictionary with type `[String: AnyObject]` that can be used in place of the default empty dictionary used as initial state. Use this method to set values in `state` that are inherently true of the state of view until something changes, or values that describe the initial state of a view well and will be changed throughout the view's lifetime.
+Returns a dictionary with type `[String: Any]` that can be used in place of the default empty dictionary used as initial state. Use this method to set values in `state` that are inherently true of the state of view until something changes, or values that describe the initial state of a view well and will be changed throughout the view's lifetime.
 
 **renderDeep** *method*  
 An internal method that calls `render()` and then `shadow` once `render()` has completed. Call this method once on an instance of `StateView` if you are adding a `StateView` to a `UIView`.
