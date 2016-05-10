@@ -93,8 +93,8 @@ let nextButton = place(NextButton.self, "next button") { make in
   make.height.equalTo(44)
   make.width.equalTo(120)
 }
-nextButton.prop(forKey: "enabled", is: true)
-nextButton.prop(forKey: "title", is: "Continue")
+nextButton.prop(forKey: SurveyViewKey.ButtonEnabled, is: true)
+nextButton.prop(forKey: SurveyViewKey.ButtonTitle, is: "Continue")
 
 
 
@@ -103,12 +103,12 @@ let shippingSummary = place(ShippingSummary.self, "shipping summary") { make in
   make.center.equalTo(self)
 }
 let selectedShipping = self.state["selectedShipping"]
-shippingSummary.prop(forKey: "shipping", is: selectedShipping)
+shippingSummary.prop(forKey: CheckoutKey.Shipping, is: selectedShipping)
 ````
 
 You can then access any of the values passed in `props` in that subview by accessing `self.props`. You are encouraged to pass objects of any types that work for you in `props`, as `props` allows values of type `Any`.
 
-You can use `prop(forKey: String, isLinkedToKeyInState: String) -> Void` as a shortcut to pass a value in `state` as a `prop` .
+You can use `prop(forKey: StateKey, isLinkedToKeyInState: String) -> Void` as a shortcut to pass a value in `state` as a `prop` .
 
 ```swift
 let shippingSummary = place(ShippingSummary.self, "shipping summary") { make in
@@ -117,7 +117,7 @@ let shippingSummary = place(ShippingSummary.self, "shipping summary") { make in
   make.centerX.equalTo(self)
   make.bottom.equalTo(self)
 }
-shippingSummary.prop(forKey: "shipping", isLinkedToKeyInState: "selectedShipping")
+shippingSummary.prop(forKey: CheckoutKey.Shipping, isLinkedToKeyInState: "selectedShipping")
 ````
 
 This way you can easily connect one view's use of a value in `state` with its subview's use of that same value.
@@ -131,8 +131,8 @@ let canvas = place(CanvasView.self, key: "canvas") { make in
 	make.size.equalTo(self)
 	make.center.equalTo(self)
 }
-canvas.prop(forKey: "image", isLinkedToKeyInState: "selectedImage")
-canvas.prop(forKey: "didPickImage") { values in
+canvas.prop(forKey: CanvasKey.Image, isLinkedToKeyInState: "selectedImage")
+canvas.prop(forKey: CanvasKey.DidPickImage) { values in
 	if let image = values["image"] as? UIImage {
 		self.state["selectedImage"] = image
 	}
