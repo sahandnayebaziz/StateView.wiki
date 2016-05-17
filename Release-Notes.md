@@ -1,3 +1,10 @@
+### 1.2
+_Released on May 15th, 2016_
+
+**Additions**
+- The `renderDeep()` method of StateView is now public.
+
+
 ### 1.1
 _Released on April 26th, 2016_
 
