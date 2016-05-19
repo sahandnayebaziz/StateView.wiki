@@ -21,15 +21,15 @@ class HomeViewController: StateViewController {
 }
 ```
 
-To add your `StateView` subclass to an existing `UIView`, simply add your subclass with `addSubview()` and call the `renderDeep()` instance method on the new instance of your subclass:
+To add your `StateView` subclass to an existing `UIView`, simply add your subclass with `addSubview()` and call the `setRootView()` instance method on the new instance of your subclass:
 
 ```swift
 let homeView = HomeView(parentViewController: self)
 view.addSubview(homeView)
-homeView.renderDeep()
+homeView.setRootView()
 ```
 
-The call to `renderDeep()` will run the first pass of `render()` and set the view up to update itself when your data changes. All children of this `StateView`will update themselves without any further setup. Calling `renderDeep` is only required on the first `StateView` subclass in a view hierarchy if that instance was added manually.
+The call to `setRootView()` will run the first pass of `render()` and set the view up to update itself when your data changes. All children of this `StateView`will update themselves without any further setup. Calling `setRootView` is only required on the first `StateView` subclass in a view hierarchy if that instance was added manually.
 
 For more on `StateView` and `StateViewController`, visit the [full documentation](https://github.com/sahandnayebaziz/StateView/wiki/Documentation).
 
