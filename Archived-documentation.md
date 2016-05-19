@@ -1,6 +1,7 @@
 This page contains the documentation provided with past releases of StateView.
 
 Contents
+- [v1.2](#12)
 - [v1.0](#10)
 - [v0.2](#02-release-candidate-1)
 
