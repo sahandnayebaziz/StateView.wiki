@@ -1,0 +1,1 @@
+Take a look at the [known issues](https://github.com/sahandnayebaziz/StateView/wiki/Known-Issues) and help improve StateView.
